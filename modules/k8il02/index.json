@@ -59,11 +59,11 @@
     "nextPage": { "tr": "Sonraki sayfa", "en": "Next page", "ar": "الصفحة التالية" },
     "pageN": { "tr": "Sayfa {n}", "en": "Page {n}", "ar": "الصفحة {n}" },
     "permitLabel": { "tr": "Yetki belgesi no", "en": "Authorization certificate no.", "ar": "رقم شهادة التفويض" },
-    "permitDemo": { "tr": "Yetki belgesi no: örnek ilan (DEMO)", "en": "Authorization no.: sample listing (DEMO)", "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)" },
+    "permitDemo": { "tr": "Yetki belgesi no: örnek ilan", "en": "Authorization no.: sample listing", "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)" },
     "perMonth": { "tr": "/ ay", "en": "/ month", "ar": "/ شهريًا" },
     "details": { "tr": "İlan detayı", "en": "View listing", "ar": "تفاصيل الإعلان" },
     "dateLabel": { "tr": "İlan tarihi", "en": "Listed on", "ar": "تاريخ الإعلان" },
-    "demoNote": { "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).", "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).", "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)." }
+    "demoNote": { "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.", "en": "Listings on this page are fictional; authorization numbers are samples.", "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)." }
   },
   "data": {
     "facets": ["type", "rooms", "m2", "price", "district"],

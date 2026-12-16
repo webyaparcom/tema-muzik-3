@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2435,7 +2435,7 @@
           "ru": "Mızrap Akademi"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2565,7 +2565,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Altı enstrüman, küçük gruplar ve her dönem sonunda sahne. Kurgusal demo müzik okulu.",
+          "tr": "Altı enstrüman, küçük gruplar ve her dönem sonunda sahne..",
           "en": "Six instruments, small groups and a stage at the end of every term. A fictional demo music school.",
           "ar": "ست آلات ومجموعات صغيرة ومسرح في نهاية كل فصل. مدرسة موسيقى تجريبية افتراضية.",
           "de": "Sechs Instrumente, kleine Gruppen und am Ende jedes Semesters ein Auftritt. Fiktive Demo-Musikschule.",
@@ -2607,7 +2607,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Altı enstrüman, küçük gruplar ve her dönem sonunda sahne. Kurgusal demo müzik okulu.",
+          "tr": "Altı enstrüman, küçük gruplar ve her dönem sonunda sahne..",
           "en": "Six instruments, small groups and a stage at the end of every term. A fictional demo music school.",
           "ar": "ست آلات ومجموعات صغيرة ومسرح في نهاية كل فصل. مدرسة موسيقى تجريبية افتراضية.",
           "de": "Sechs Instrumente, kleine Gruppen und am Ende jedes Semesters ein Auftritt. Fiktive Demo-Musikschule.",
@@ -2664,7 +2664,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -2957,10 +2957,10 @@
           "ru": "Информация об обработке данных"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı. Yeriniz, okulun onay aramasından sonra kesinleşir. (Demo)",
-          "en": "Your request is ready. Your place is confirmed after the school calls you. (Demo)",
+          "tr": "Talebiniz hazırlandı. Yeriniz, okulun onay aramasından sonra kesinleşir.",
+          "en": "Your request is ready. Your place is confirmed after the school calls you.",
           "ar": "طلبك جاهز. يُؤكَّد مكانك بعد اتصال المدرسة. (تجريبي)",
-          "de": "Ihre Anfrage ist bereit. Ihr Platz wird nach dem Bestätigungsanruf der Schule festgelegt. (Demo)",
+          "de": "Ihre Anfrage ist bereit. Ihr Platz wird nach dem Bestätigungsanruf der Schule festgelegt.",
           "ru": "Ваш запрос готов. Место подтвердится после звонка из школы. (Демо)"
         },
         "konu": {
@@ -3187,7 +3187,7 @@
           "ru": "Из класса на сцену"
         },
         "metin": {
-          "tr": "Derslikler, prova odası ve dönem sonu konseri. Görseller temsilîdir; öğrenci fotoğrafı kullanılmaz.",
+          "tr": "Derslikler, prova odası ve dönem sonu konseri.",
           "en": "Classrooms, the practice room and the end-of-term concert. Images are representative; no student photos are used.",
           "ar": "القاعات وغرفة التمرين وحفلة نهاية الفصل. الصور تمثيلية؛ لا تُستخدم صور الطلاب.",
           "de": "Klassenräume, Probenraum und Semesterabschlusskonzert. Die Bilder sind symbolisch; es werden keine Schülerfotos verwendet.",

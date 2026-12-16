@@ -37,17 +37,18 @@
   .modulex-galeri-yigin-dugme--ikincil:hover { border-color: --accent--; }
   .modulex-galeri-yigin-dugme .material-symbols-outlined { font-size: 20px; }
 
-  .modulex-galeri-yigin-kolaj { display: flex; flex-wrap: wrap; padding-block: 12px 24px; padding-inline: 2% 6%; }
+  /* Kolaj kayması düzen kutusunda değil translate ile (1.0.1): düzende öğeler 2'li satırlar (28px satır aralığı), çift öğe 64px aşağı
+     kayar → satırlar görselde iç içe biner ama düzen satırları çakışmaz (ızgara denetimi / dengeleyici 2-2-2 görür). Son tek öğe ortalı geniş kapanış. */
+  .modulex-galeri-yigin-kolaj { display: flex; flex-wrap: wrap; align-items: flex-start; row-gap: 28px; padding-block: 12px 88px; padding-inline: 2% 6%; }
   .modulex-galeri-yigin-oge { position: relative; width: 52%; padding: 10px 10px 14px; background: --kartBg--; box-shadow: 0 24px 40px -26px color-mix(in srgb, --text-- 75%, transparent); transform: rotate(var(--d)); transition: transform 0.4s ease, box-shadow 0.4s ease; }
-  .modulex-galeri-yigin-oge:nth-child(even) { margin-inline-start: -6%; margin-block-start: 64px; }
-  .modulex-galeri-yigin-oge:nth-child(n+3):nth-child(odd) { margin-block-start: -36px; }
-  .modulex-galeri-yigin-oge:nth-child(n+3):nth-child(even) { margin-block-start: 28px; }
+  .modulex-galeri-yigin-oge:nth-child(even) { margin-inline-start: -6%; translate: 0 64px; }
+  .modulex-galeri-yigin-oge:nth-child(odd):last-child:not(:first-child) { width: 72%; margin-inline: auto; }
   .modulex-galeri-yigin-oge:hover { z-index: 2; transform: rotate(0deg) scale(1.04); box-shadow: 0 34px 50px -26px color-mix(in srgb, --text-- 80%, transparent); }
   .modulex-galeri-yigin-g { width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
   .modulex-galeri-yigin-ad { margin-block-start: 10px; font-size: 0.9rem; font-weight: 650; }
   @media (max-width: 768px) {
     .modulex-galeri-yigin-kolaj { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 6px; }
-    .modulex-galeri-yigin-kolaj .modulex-galeri-yigin-oge { width: auto; margin: 0; padding: 6px 6px 10px; transform: rotate(calc(var(--d) * 0.4)); }
+    .modulex-galeri-yigin-kolaj .modulex-galeri-yigin-oge { width: auto; margin: 0; padding: 6px 6px 10px; translate: none; transform: rotate(calc(var(--d) * 0.4)); }
     .modulex-galeri-yigin-ad { font-size: 0.82rem; }
   }
   .modulex-galeri-yigin-yer { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; background: color-mix(in srgb, --accent-- 14%, --kartBg--); color: --accentInk--; }

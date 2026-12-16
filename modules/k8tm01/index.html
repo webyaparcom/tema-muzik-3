@@ -5,7 +5,7 @@
       <h2 class="modulex-team-title">{{title}}</h2>
       <p class="modulex-team-desc">{{description}}</p>
     </div>
-    <div class="modulex-team-grid">
+    <div class="modulex-team-grid" style="{{tm1GridStyle}}">
       {{html}}
     </div>
   </div>
@@ -56,12 +56,14 @@
   }
 
   .modulex-team-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 24px;
   }
 
   .modulex-team-card {
+    flex: 0 0 calc((100% - (var(--tm1-cD, 4) - 1) * 24px) / var(--tm1-cD, 4));
     background: --cardbg--;
     border: 1px solid --bordercolor--;
     border-radius: 16px;
@@ -134,6 +136,12 @@
     }
   }
 
+  @media (max-width: 1024px) {
+    .modulex-team-card {
+      flex: 0 0 calc((100% - (var(--tm1-cT, 3) - 1) * 24px) / var(--tm1-cT, 3));
+    }
+  }
+
   @media (max-width: 768px) {
     .modulex-team {
       padding: 48px 14px;
@@ -144,8 +152,11 @@
     }
 
     .modulex-team-grid {
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
       gap: 16px;
+    }
+
+    .modulex-team-card {
+      flex: 0 0 100%;
     }
 
     [class*="modulex"] {

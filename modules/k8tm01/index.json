@@ -20,7 +20,8 @@
       "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
       "en": "Our experienced team is here to add value to your projects."
     },
-    "accentText": "#ffffff"
+    "accentText": "#ffffff",
+    "size": 4
   },
   "data": [
     {
@@ -62,7 +63,7 @@
   ],
   "category": "team",
   "description": "Ekip üyeleri modülü. Fotoğraf, isim, unvan ve kısa biyografiyi responsive kart grid'inde gösterir. Fotoğraf yoksa ikon fallback, çok dilli unvan/biyografi ve animasyonlu giriş içerir.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "icon": "groups",
   "veri": {
     "statik": true,

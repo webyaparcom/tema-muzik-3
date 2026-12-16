@@ -1,7 +1,7 @@
 {
   "name": "Galeri Yığın — üst üste binen kolaj ve yapışkan başlık",
   "description": "Solda kaydırırken sabit kalan başlık; sağda çerçeveli görseller birbirinin üstüne hafif kayarak binen eğik bir kolaj. Üzerine gelen görsel öne çıkar. Mobilde iki sütun. Görseller ayrık hücrelerde değil, örtüşen katmanlar halinde (negatif boşluk + dönüş + z-sırası): masaya saçılmış fotoğraf hissi. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icon": "layers",
   "category": "galeri",
   "subCategory": "stacked-collage",
