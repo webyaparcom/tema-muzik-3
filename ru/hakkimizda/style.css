@@ -335,17 +335,17 @@
   .b0001-galeri-yigin-dugme--ikincil:hover { border-color: var(--mx-site-primary, #2563eb); }
   .b0001-galeri-yigin-dugme .material-symbols-outlined { font-size: 20px; }
 
-  .b0001-galeri-yigin-kolaj { display: flex; flex-wrap: wrap; padding-block: 12px 24px; padding-inline: 2% 6%; }
+  
+  .b0001-galeri-yigin-kolaj { display: flex; flex-wrap: wrap; align-items: flex-start; row-gap: 28px; padding-block: 12px 88px; padding-inline: 2% 6%; }
   .b0001-galeri-yigin-oge { position: relative; width: 52%; padding: 10px 10px 14px; background: var(--mx-site-bg, #ffffff); box-shadow: 0 24px 40px -26px color-mix(in srgb, var(--mx-site-text, #111318) 75%, transparent); transform: rotate(var(--d)); transition: transform 0.4s ease, box-shadow 0.4s ease; }
-  .b0001-galeri-yigin-oge:nth-child(even) { margin-inline-start: -6%; margin-block-start: 64px; }
-  .b0001-galeri-yigin-oge:nth-child(n+3):nth-child(odd) { margin-block-start: -36px; }
-  .b0001-galeri-yigin-oge:nth-child(n+3):nth-child(even) { margin-block-start: 28px; }
+  .b0001-galeri-yigin-oge:nth-child(even) { margin-inline-start: -6%; translate: 0 64px; }
+  .b0001-galeri-yigin-oge:nth-child(odd):last-child:not(:first-child) { width: 72%; margin-inline: auto; }
   .b0001-galeri-yigin-oge:hover { z-index: 2; transform: rotate(0deg) scale(1.04); box-shadow: 0 34px 50px -26px color-mix(in srgb, var(--mx-site-text, #111318) 80%, transparent); }
   .b0001-galeri-yigin-g { width: 100%; aspect-ratio: 4 / 3; height: auto; object-fit: cover; }
   .b0001-galeri-yigin-ad { margin-block-start: 10px; font-size: 0.9rem; font-weight: 650; }
   @media (max-width: 768px) {
     .b0001-galeri-yigin-kolaj { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 6px; }
-    .b0001-galeri-yigin-kolaj .b0001-galeri-yigin-oge { width: auto; margin: 0; padding: 6px 6px 10px; transform: rotate(calc(var(--d) * 0.4)); }
+    .b0001-galeri-yigin-kolaj .b0001-galeri-yigin-oge { width: auto; margin: 0; padding: 6px 6px 10px; translate: none; transform: rotate(calc(var(--d) * 0.4)); }
     .b0001-galeri-yigin-ad { font-size: 0.82rem; }
   }
   .b0001-galeri-yigin-yer { display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; background: color-mix(in srgb, var(--mx-site-primary, #2563eb) 14%, var(--mx-site-bg, #ffffff)); color: color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318)); }
